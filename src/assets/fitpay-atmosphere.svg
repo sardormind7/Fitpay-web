@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="960" y1="0" x2="960" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081322"/>
+      <stop offset=".48" stop-color="#142943"/>
+      <stop offset="1" stop-color="#536579"/>
+    </linearGradient>
+    <radialGradient id="horizonGlow" cx="0" cy="0" r="1" gradientTransform="matrix(0 508 -780 0 1392 502)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D2C7AE" stop-opacity=".38"/>
+      <stop offset=".38" stop-color="#8FA2B3" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#718294" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="farRidge" x1="925" y1="286" x2="925" y2="768" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#40566C"/>
+      <stop offset=".56" stop-color="#293E54"/>
+      <stop offset="1" stop-color="#172B40"/>
+    </linearGradient>
+    <linearGradient id="midRidge" x1="811" y1="416" x2="811" y2="802" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#293F55"/>
+      <stop offset="1" stop-color="#14283C"/>
+    </linearGradient>
+    <linearGradient id="nearRidge" x1="921" y1="537" x2="921" y2="894" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B3046"/>
+      <stop offset="1" stop-color="#091827"/>
+    </linearGradient>
+    <linearGradient id="ocean" x1="960" y1="625" x2="960" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#263D50"/>
+      <stop offset=".42" stop-color="#152B3D"/>
+      <stop offset="1" stop-color="#091624"/>
+    </linearGradient>
+    <linearGradient id="reflection" x1="1370" y1="626" x2="1370" y2="1036" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C8BFAE" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#C8BFAE" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="952" y="106" width="880" height="790" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="76"/>
+    </filter>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1920v1200H0z"/>
+  <path fill="url(#horizonGlow)" d="M0 0h1920v1200H0z"/>
+  <ellipse cx="1395" cy="495" fill="#D6C9AE" fill-opacity=".12" filter="url(#softGlow)" rx="365" ry="258"/>
+  <circle cx="1394" cy="493" r="100" fill="#E0D5BE" fill-opacity=".18"/>
+  <path fill="url(#farRidge)" d="m0 645 176-128 113 45 185-198 105 85 146-162 113 112 131-74 100 105 133-134 93 98 102-68 100 93 90-48 133 119v319H0V645Z"/>
+  <path fill="#B5C0C9" fill-opacity=".14" d="m474 364 105 85-55-20-45 19-28-15-51 8 74-77Zm260-77 113 112-66-34-47 15-49-33-45 15 94-75Zm480 39 93 98-65-34-39 14-50-30-45 8 106-56Zm295 30 100 93-64-30-37 12-50-31-45 9 96-53Z"/>
+  <path fill="url(#midRidge)" d="m0 739 130-98 116 35 149-90 111 47 127-125 116 69 143-108 117 62 140-127 99 70 124-82 119 83 145-66 128 111v360H0V739Z"/>
+  <path fill="#8396A5" fill-opacity=".11" d="m510 633 127-125 116 69-63-22-47 16-39-22-42 7-52 36Zm492-171 140 62-64-18-35 15-42-21-46 6 47-44Zm264-65 99 70-61-18-38 12-42-20-40 8 82-52Z"/>
+  <path fill="url(#nearRidge)" d="m0 850 156-94 113 51 115-75 114 42 150-98 103 43 118-76 123 61 133-90 135 59 113-74 128 62 111-31 108 79v287H0V850Z"/>
+  <path fill="url(#ocean)" d="M0 784c220 42 349 47 555 9 211-39 346-30 523 5 205 41 399 43 842-12v414H0V784Z"/>
+  <path fill="url(#reflection)" d="M1289 638c55 2 117-2 176-12-20 126-17 277 16 402-69-37-118-94-152-167-35-75-45-148-40-223Z"/>
+  <g stroke="#D3D7D5" stroke-opacity=".13" stroke-linecap="round">
+    <path d="M124 842c135 13 228 9 331-7"/>
+    <path d="M213 883c112 10 204 8 281-3"/>
+    <path d="M690 824c118-12 202-12 296 0"/>
+    <path d="M1040 867c160 15 280 14 390-3"/>
+    <path d="M1405 827c118-13 228-14 353-4"/>
+    <path d="M111 943c174 17 291 15 430-4"/>
+    <path d="M711 918c145-13 250-12 371 1"/>
+    <path d="M1281 960c157 20 315 18 473-3"/>
+    <path d="M388 1016c122 11 225 9 307-3"/>
+    <path d="M879 1046c168 15 303 14 438-4"/>
+    <path d="M140 1094c202 16 348 13 490-5"/>
+  </g>
+  <path fill="#050C15" fill-opacity=".26" d="M0 0h1920v1200H0z"/>
+</svg>
